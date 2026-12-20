@@ -31,6 +31,16 @@ python3 -m http.server 8000
 
 Then open <http://localhost:8000>. Any other static web server works too.
 
+## Use it as a Chrome extension
+
+1. On GitHub, choose **Code → Download ZIP**, then unzip it somewhere you will keep it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Choose **Load unpacked** and pick the unzipped folder that contains `manifest.json`.
+4. Click the PageTuck icon to open it in a tab.
+
+The extension asks for no permissions and works offline. To make a ZIP for the Chrome
+Web Store, run `extension/package.sh`.
+
 ## Put it online
 
 PageTuck is a plain static site. On GitHub, open **Settings → Pages**, choose

@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "PageTuck: private PDF and image tools",
+  "short_name": "PageTuck",
+  "version": "1.0.0",
+  "description": "Turn images into PDFs, combine and compress PDFs, and convert images. Your files never leave your device.",
+  "homepage_url": "https://jibi13.github.io/pagetuck/",
+  "icons": {
+    "16": "extension/icon-16.png",
+    "48": "extension/icon-48.png",
+    "128": "extension/icon-128.png"
+  },
+  "action": { "default_title": "Open PageTuck" },
+  "background": { "service_worker": "extension/background.js" },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}
