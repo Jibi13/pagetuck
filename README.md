@@ -2,6 +2,8 @@
 
 PDF and image tools that run entirely in your browser. Your files never leave your device.
 
+**[Open PageTuck](https://jibi13.github.io/pagetuck/)**: free, with nothing to install.
+
 | Tool | What it does |
 | --- | --- |
 | **Images to PDF** | Turns images into a PDF, with a choice of page size and margin |
