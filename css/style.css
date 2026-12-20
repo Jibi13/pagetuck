@@ -59,3 +59,7 @@ footer { padding: 20px 0 32px; border-top: 1px solid var(--line); color: var(--s
   #files li:has(button ~ button) { flex-wrap: wrap; }
   #files li:has(button ~ button) .name { flex: 1 1 calc(100% - 60px); }
 }
+main a:not(.download), footer a { color: var(--link); }
+.prose { max-width: 720px; }
+.prose h3 { margin: 28px 0 4px; }
+.prose p { margin: 0 0 12px; }
